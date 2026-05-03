@@ -1,0 +1,19 @@
+🚀 Excited to share my progress in the CodeAlpha Cyber Security Internship!
+
+🔐 Task 1: Basic Network Sniffer
+
+I built a Python-based network sniffer using Scapy that captures and analyzes live network packets. The program displays important details like source IP, destination IP, protocol (TCP/UDP/ICMP), ports, and payload information.
+
+💡 Key Learnings:
+- Understanding how network packets flow
+- Real-time traffic analysis
+- TCP/IP protocol basics
+- Observing encrypted HTTPS traffic
+
+🛠 Tools Used:
+Python | Scapy | VS Code
+
+🔗 GitHub Repository:
+[Paste your GitHub link here]
+
+#CyberSecurity #Python #Networking #CodeAlpha #Internship #LearningJourney
